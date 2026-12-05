@@ -1,5 +1,5 @@
 {
-  "diperbarui": "05/12/2026 20:21",
+  "diperbarui": "05/12/2026 20:23",
   "pesanan": {
     "ZL-24DC48": {
       "nama": "elzy",
@@ -54,6 +54,12 @@
       "tanggal": "05/12/2026 20:21",
       "layanan": "Cuci Setrika 9 kg, Setrika 8.5 kg",
       "status": "diproses"
+    },
+    "ZL-6AELG7": {
+      "nama": "zahra",
+      "tanggal": "05/12/2026 20:23",
+      "layanan": "Cuci Setrika 11 kg",
+      "status": "menunggu"
     }
   }
 }
