@@ -1,5 +1,5 @@
 {
-  "diperbarui": "07/12/2026 15:23",
+  "diperbarui": "07/12/2026 15:26",
   "harga": {
     "kiloan": [
       {
@@ -205,6 +205,12 @@
     "ZL-GL9VZG": {
       "nama": "laila",
       "tanggal": "07/12/2026 15:22",
+      "layanan": "Cuci Setrika 10 kg",
+      "status": "menunggu"
+    },
+    "ZL-HR7HPF": {
+      "nama": "pah",
+      "tanggal": "07/12/2026 15:26",
       "layanan": "Cuci Setrika 10 kg",
       "status": "menunggu"
     }
