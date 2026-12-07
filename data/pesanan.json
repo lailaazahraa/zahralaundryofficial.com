@@ -1,5 +1,5 @@
 {
-  "diperbarui": "07/12/2026 14:51",
+  "diperbarui": "07/12/2026 14:54",
   "harga": {
     "kiloan": [
       {
@@ -194,6 +194,12 @@
       "nama": "laila",
       "tanggal": "07/12/2026 14:51",
       "layanan": "Cuci Setrika 10 kg",
+      "status": "menunggu"
+    },
+    "ZL-W27BGZ": {
+      "nama": "LAILA",
+      "tanggal": "07/12/2026 14:54",
+      "layanan": "Cuci Setrika 10 kg, Cuci Setrika 10 kg, Cuci Setrika 40 kg",
       "status": "menunggu"
     }
   }
