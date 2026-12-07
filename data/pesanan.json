@@ -1,5 +1,110 @@
 {
-  "diperbarui": "07/12/2026 13:58",
+  "diperbarui": "07/12/2026 14:23",
+  "harga": {
+    "kiloan": [
+      {
+        "nama": "Cuci Setrika",
+        "harga": 8000,
+        "satuan": "kg"
+      },
+      {
+        "nama": "Cuci Lipat",
+        "harga": 5000,
+        "satuan": "kg"
+      },
+      {
+        "nama": "Setrika",
+        "harga": 4000,
+        "satuan": "kg"
+      }
+    ],
+    "satuan": [
+      {
+        "nama": "Selimut (Single)",
+        "harga": 15000,
+        "satuan": "pcs"
+      },
+      {
+        "nama": "Selimut (Queen)",
+        "harga": 20000,
+        "satuan": "pcs"
+      },
+      {
+        "nama": "Selimut (King)",
+        "harga": 25000,
+        "satuan": "pcs"
+      },
+      {
+        "nama": "Bed Cover (Single)",
+        "harga": 20000,
+        "satuan": "pcs"
+      },
+      {
+        "nama": "Bed Cover (Queen)",
+        "harga": 25000,
+        "satuan": "pcs"
+      },
+      {
+        "nama": "Bed Cover (King)",
+        "harga": 30000,
+        "satuan": "pcs"
+      },
+      {
+        "nama": "Set Sprei (Single)",
+        "harga": 15000,
+        "satuan": "set"
+      },
+      {
+        "nama": "Set Sprei (Queen)",
+        "harga": 20000,
+        "satuan": "set"
+      },
+      {
+        "nama": "Set Sprei (King)",
+        "harga": 25000,
+        "satuan": "set"
+      }
+    ],
+    "paket": [
+      {
+        "nama": "Paket A (30kg)",
+        "harga": 150000,
+        "satuan": "paket"
+      },
+      {
+        "nama": "Paket B (50kg)",
+        "harga": 225000,
+        "satuan": "paket"
+      },
+      {
+        "nama": "Paket C (100kg)",
+        "harga": 400000,
+        "satuan": "paket"
+      }
+    ]
+  },
+  "diskon": {
+    "aktif": true,
+    "tingkat": [
+      {
+        "min_kg": 10,
+        "gratis_kg": 1
+      },
+      {
+        "min_kg": 20,
+        "gratis_kg": 2
+      },
+      {
+        "min_kg": 50,
+        "gratis_kg": 6
+      },
+      {
+        "min_kg": 100,
+        "gratis_kg": 15
+      }
+    ],
+    "harga_lipat": 5000
+  },
   "pesanan": {
     "ZL-24DC48": {
       "nama": "elzy",
