@@ -1,5 +1,5 @@
 {
-  "diperbarui": "07/12/2026 14:49",
+  "diperbarui": "07/12/2026 14:50",
   "harga": {
     "kiloan": [
       {
@@ -103,9 +103,25 @@
         "gratis_kg": 15
       }
     ],
-    "harga_setrika_manual": 4000,
-    "harga_setrika_otomatis": 4000,
-    "harga_setrika": 4000
+    "harga_setrika": 4000,
+    "aturan": [
+      {
+        "nama": "Gratis setrika 1 kg",
+        "ringkas": "Cucian min. 10 kg: gratis 1 kg (setrika)"
+      },
+      {
+        "nama": "Gratis setrika 2 kg",
+        "ringkas": "Cucian min. 20 kg: gratis 2 kg (setrika)"
+      },
+      {
+        "nama": "Gratis setrika 6 kg",
+        "ringkas": "Cucian min. 50 kg: gratis 6 kg (setrika)"
+      },
+      {
+        "nama": "Gratis setrika 15 kg",
+        "ringkas": "Cucian min. 100 kg: gratis 15 kg (setrika)"
+      }
+    ]
   },
   "pesanan": {
     "ZL-24DC48": {
