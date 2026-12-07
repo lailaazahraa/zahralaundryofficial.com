@@ -1,5 +1,5 @@
 {
-  "diperbarui": "07/12/2026 14:31",
+  "diperbarui": "07/12/2026 14:32",
   "harga": {
     "kiloan": [
       {
@@ -103,9 +103,9 @@
         "gratis_kg": 15
       }
     ],
-    "harga_setrika_manual": 6000,
+    "harga_setrika_manual": 4000,
     "harga_setrika_otomatis": 4000,
-    "harga_setrika": 6000
+    "harga_setrika": 4000
   },
   "pesanan": {
     "ZL-24DC48": {
