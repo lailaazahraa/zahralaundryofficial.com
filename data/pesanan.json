@@ -1,5 +1,5 @@
 {
-  "diperbarui": "07/12/2026 14:50",
+  "diperbarui": "07/12/2026 14:51",
   "harga": {
     "kiloan": [
       {
@@ -188,6 +188,12 @@
       "nama": "lily",
       "tanggal": "07/12/2026 14:29",
       "layanan": "Cuci Setrika 100 kg",
+      "status": "menunggu"
+    },
+    "ZL-2AEENC": {
+      "nama": "laila",
+      "tanggal": "07/12/2026 14:51",
+      "layanan": "Cuci Setrika 10 kg",
       "status": "menunggu"
     }
   }
